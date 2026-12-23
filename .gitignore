@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.local/
+.env*
+*.tgz
+*.log
+auth.json
+.pi/
+.DS_Store
